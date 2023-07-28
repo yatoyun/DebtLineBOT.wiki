@@ -27,3 +27,20 @@ LineBotHandler --> DebtManager
 DebtManager --> DynamoDB
 LineBotHandler --> Message
 ```
+
+## Directory
+line-debt-bot/
+│
+├── src/                           # ソースコードディレクトリ
+│   ├── line_bot_handler.py        # LineBotHandlerクラスを含むファイル
+│   ├── debt_manager.py            # DebtManagerクラスを含むファイル
+│   └── dynamo_db.py               # DynamoDBクラスを含むファイル
+│
+├── tests/                         # テストコードディレクトリ
+│   ├── test_line_bot_handler.py   # LineBotHandlerクラスのテストを含むファイル
+│   ├── test_debt_manager.py       # DebtManagerクラスのテストを含むファイル
+│   └── test_dynamo_db.py          # DynamoDBクラスのテストを含むファイル
+│
+├── .gitignore                     # gitが無視するべきファイルやディレクトリを指定
+├── requirements.txt               # プロジェクトで使用するPythonパッケージをリストアップ
+└── README.md                      # プロジェクトの説明、セットアップ方法などを記述
