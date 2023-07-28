@@ -29,6 +29,7 @@ LineBotHandler --> Message
 ```
 
 ## Directory
+```
 line-debt-bot/
 │
 ├── src/                           # ソースコードディレクトリ
@@ -44,3 +45,4 @@ line-debt-bot/
 ├── .gitignore                     # gitが無視するべきファイルやディレクトリを指定
 ├── requirements.txt               # プロジェクトで使用するPythonパッケージをリストアップ
 └── README.md                      # プロジェクトの説明、セットアップ方法などを記述
+```
