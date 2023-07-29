@@ -42,6 +42,7 @@ line-debt-bot/
 │   ├── test_debt_manager.py       # DebtManagerクラスのテストを含むファイル
 │   └── test_dynamo_db.py          # DynamoDBクラスのテストを含むファイル
 │
+├── config.py                      # url等 (gitignoreに入れる）
 ├── .gitignore                     # gitが無視するべきファイルやディレクトリを指定
 ├── requirements.txt               # プロジェクトで使用するPythonパッケージをリストアップ
 └── README.md                      # プロジェクトの説明、セットアップ方法などを記述
